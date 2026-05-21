@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Case Studies — Real Migrations, Real Numbers | CloudLeapers</title>
+  <meta name="description" content="Four migration case studies from CloudLeapers: legacy estate discovery, Informatica-to-Snowflake conversion, AI-generated UAT, and 100% data parity validation." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="container nav__inner">
+    <a href="index.html" class="brand"><span class="brand-mark"></span>CloudLeapers</a>
+    <nav>
+      <ul class="nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="case-studies.html" class="active">Case Studies</a></li>
+        <li><a href="resources.html">Resource Planning</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="team.html">Team</a></li>
+      </ul>
+    </nav>
+    <div class="nav__cta">
+      <a href="contact.html" class="btn btn--ghost btn--sm">Talk to us</a>
+      <a href="contact.html#demo" class="btn btn--accent btn--sm">Book a Demo <span class="arr">→</span></a>
+      <button class="nav__menu-toggle">Menu</button>
+    </div>
+  </div>
+</header>
+
+<!-- HEAD -->
+<section class="page-head page-head--split">
+  <div class="container">
+    <div class="page-head__inner">
+      <div>
+        <div class="page-head__crumbs"><a href="index.html">Home</a> <span>/</span> <span>Case Studies</span></div>
+        <span class="eyebrow">Migrations in the wild</span>
+        <h1>Four products. Four migrations. Real numbers.</h1>
+        <p class="lede">Every CloudLeapers engagement is governed by the same standard: did we get the client to production faster, cheaper, and with audit-ready evidence? These four case studies — one per product in the Leap Suite — show what that looks like in practice. Names are anonymised; the numbers are not.</p>
+      </div>
+      <div class="page-head__visual" aria-hidden="true">
+        <svg viewBox="0 0 560 440" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="cs-grad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#15B5A8"/>
+              <stop offset="100%" stop-color="#0E6E73"/>
+            </linearGradient>
+          </defs>
+          <!-- Orbits -->
+          <circle cx="280" cy="220" r="190" fill="none" stroke="#0E6E73" stroke-opacity="0.06" stroke-dasharray="2 8"/>
+
+          <!-- 4 industry cards in a 2x2 grid -->
+          <!-- Retail -->
+          <g>
+            <rect x="80" y="80" width="180" height="120" rx="12" fill="#0E6E73"/>
+            <text x="100" y="108" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="2" fill="#15B5A8">RETAIL · CASE 01</text>
+            <text x="100" y="138" font-family="Bricolage Grotesque, serif" font-size="22" font-weight="600" fill="#fff">11 days</text>
+            <text x="100" y="160" font-family="Plus Jakarta Sans, sans-serif" font-size="10" fill="#fff" opacity="0.7">to full estate map</text>
+            <text x="100" y="184" font-family="Bricolage Grotesque, serif" font-size="13" font-weight="500" fill="#15B5A8">LeapScan</text>
+          </g>
+          <!-- Insurance -->
+          <g>
+            <rect x="300" y="80" width="180" height="120" rx="12" fill="#F26B1F"/>
+            <text x="320" y="108" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="2" fill="#fff" opacity="0.7">INSURANCE · CASE 02</text>
+            <text x="320" y="138" font-family="Bricolage Grotesque, serif" font-size="22" font-weight="600" fill="#fff">14 wks</text>
+            <text x="320" y="160" font-family="Plus Jakarta Sans, sans-serif" font-size="10" fill="#fff" opacity="0.85">to cut-over</text>
+            <text x="320" y="184" font-family="Bricolage Grotesque, serif" font-size="13" font-weight="500" fill="#fff">LeapShift</text>
+          </g>
+          <!-- Logistics -->
+          <g>
+            <rect x="80" y="220" width="180" height="120" rx="12" fill="#1B3340"/>
+            <text x="100" y="248" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="2" fill="#15B5A8">LOGISTICS · CASE 03</text>
+            <text x="100" y="278" font-family="Bricolage Grotesque, serif" font-size="22" font-weight="600" fill="#fff">4 days</text>
+            <text x="100" y="300" font-family="Plus Jakarta Sans, sans-serif" font-size="10" fill="#fff" opacity="0.7">UAT cycle</text>
+            <text x="100" y="324" font-family="Bricolage Grotesque, serif" font-size="13" font-weight="500" fill="#15B5A8">LeapTest</text>
+          </g>
+          <!-- Healthcare -->
+          <g>
+            <rect x="300" y="220" width="180" height="120" rx="12" fill="#F2A91E"/>
+            <text x="320" y="248" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="2" fill="#1B3340">HEALTHCARE · CASE 04</text>
+            <text x="320" y="278" font-family="Bricolage Grotesque, serif" font-size="22" font-weight="600" fill="#1B3340">100%</text>
+            <text x="320" y="300" font-family="Plus Jakarta Sans, sans-serif" font-size="10" fill="#1B3340" opacity="0.8">data parity</text>
+            <text x="320" y="324" font-family="Bricolage Grotesque, serif" font-size="13" font-weight="500" fill="#1B3340">LeapLens</text>
+          </g>
+
+          <!-- Caption -->
+          <text x="280" y="400" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="2" fill="#6B7B82">FOUR PRODUCTS · FOUR INDUSTRIES</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Shared stat strip -->
+    <div class="page-stats reveal">
+      <div class="page-stats__item">
+        <span class="num">15+</span>
+        <span class="lbl">Snowflake-certified engineers</span>
+      </div>
+      <div class="page-stats__item">
+        <span class="num">4</span>
+        <span class="lbl">In-house products</span>
+      </div>
+      <div class="page-stats__item">
+        <span class="num">20+ yrs</span>
+        <span class="lbl">Industry experience</span>
+      </div>
+      <div class="page-stats__item">
+        <span class="num">3×</span>
+        <span class="lbl">Faster than manual migration</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASE GRID -->
+<section>
+  <div class="container">
+    <div class="case-grid">
+
+      <!-- LeapScan / Retail -->
+      <article class="case case--1 reveal">
+        <div class="case__cover">
+          <span class="case__cover-num">CASE 01 / LEAPSCAN</span>
+          <span class="case__cover-product">LeapScan</span>
+          <svg style="position:absolute; bottom:18px; left:24px; width:64px; height:64px; opacity:0.35;" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="40" cy="40" r="34" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="3 5"/>
+            <circle cx="40" cy="40" r="22" fill="none" stroke="#fff" stroke-width="1.5"/>
+            <circle cx="40" cy="40" r="6" fill="#fff"/>
+          </svg>
+        </div>
+        <div class="case__body">
+          <span class="case__industry">Retail · UK / Europe</span>
+          <h3>Mapping 2,400 legacy jobs for a top-10 European retailer in 11 days</h3>
+          <p><strong>Challenge —</strong> A 28-year-old SAP BODS estate. Two acquired companies. Nobody on staff who could answer "what does this job actually do" with confidence. The board wanted a migration go/no-go in three weeks; the data team needed a quarter.</p>
+          <p style="margin-top:10px;"><strong>Approach —</strong> Pointed LeapScan at the full BODS repository, source SQL, and three layers of downstream Power BI consumers. AI parsed every job, mapping, and stored procedure; produced a complexity-scored heatmap, dependency graph, and a sequencing plan ranked by business value.</p>
+          <p style="margin-top:10px;"><strong>Outcome —</strong> Delivered a quantified estate map in 11 days. Identified 312 dead jobs that could be retired pre-migration, cutting in-scope effort by 13%. Board approved the migration with confidence; cut-over started six weeks ahead of plan.</p>
+          <p style="margin-top:10px; font-family: var(--mono); font-size:12px; letter-spacing:0.04em; color:var(--muted);">Stack — SAP BODS · MS SQL Server · Snowflake (target) · Power BI</p>
+          <div class="case__metrics">
+            <div class="case__metric"><span class="num">11</span><span class="lbl">days to full estate map</span></div>
+            <div class="case__metric"><span class="num">2,400</span><span class="lbl">jobs analysed</span></div>
+            <div class="case__metric"><span class="num">13%</span><span class="lbl">scope reduction</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- LeapShift / Insurance -->
+      <article class="case case--2 reveal">
+        <div class="case__cover">
+          <span class="case__cover-num">CASE 02 / LEAPSHIFT</span>
+          <span class="case__cover-product">LeapShift</span>
+          <svg style="position:absolute; bottom:18px; left:24px; width:64px; height:64px; opacity:0.35;" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <rect x="6" y="22" width="22" height="36" rx="4" fill="#fff"/>
+            <rect x="52" y="22" width="22" height="36" rx="4" fill="#fff"/>
+            <path d="M30 40 L 50 40" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+            <path d="M44 34 L 50 40 L 44 46" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="case__body">
+          <span class="case__industry">Insurance · United States</span>
+          <h3>From Informatica to Snowflake — a Fortune-500 insurer's 14-week cut-over</h3>
+          <p><strong>Challenge —</strong> A US-headquartered insurance carrier with 1,800 Informatica PowerCenter mappings feeding actuarial and claims reporting. Existing vendor had quoted 18 months and a seven-figure run-rate. Regulatory deadlines wouldn't move.</p>
+          <p style="margin-top:10px;"><strong>Approach —</strong> Ran LeapScan first to scope, then LeapShift to convert mappings into Snowflake-native SQL and dbt models. CloudLeapers' senior engineers owned the high-complexity 18% that the AI flagged for human judgment. Ran in parallel to the legacy stack for two reconciliation cycles.</p>
+          <p style="margin-top:10px;"><strong>Outcome —</strong> Production cut-over in 14 weeks against an 18-month baseline. 78% of mappings converted by AI without human intervention; the rest re-engineered by senior data engineers. Total programme cost came in at 41% of the original vendor quote.</p>
+          <p style="margin-top:10px; font-family: var(--mono); font-size:12px; letter-spacing:0.04em; color:var(--muted);">Stack — Informatica PowerCenter · Oracle · Snowflake · dbt · Airflow</p>
+          <div class="case__metrics">
+            <div class="case__metric"><span class="num">14</span><span class="lbl">weeks to cut-over</span></div>
+            <div class="case__metric"><span class="num">1,800</span><span class="lbl">mappings converted</span></div>
+            <div class="case__metric"><span class="num">59%</span><span class="lbl">cost vs. baseline</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- LeapTest / Logistics -->
+      <article class="case case--3 reveal">
+        <div class="case__cover">
+          <span class="case__cover-num">CASE 03 / LEAPTEST</span>
+          <span class="case__cover-product">LeapTest</span>
+          <svg style="position:absolute; bottom:18px; left:24px; width:64px; height:64px; opacity:0.35;" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <rect x="14" y="14" width="52" height="52" rx="6" fill="none" stroke="#fff" stroke-width="2"/>
+            <path d="M24 40 L 35 50 L 56 28" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="case__body">
+          <span class="case__industry">Logistics · APAC + Global</span>
+          <h3>Reducing UAT from 6 weeks to 4 days at a global logistics operator</h3>
+          <p><strong>Challenge —</strong> A logistics operator running shipments across 38 countries was modernising its demand-planning warehouse. Six-week UAT cycles were the bottleneck — each minor pipeline change triggered a manual regression sweep across 14 business domains.</p>
+          <p style="margin-top:10px;"><strong>Approach —</strong> Fed LeapTest the source data dictionary, downstream report definitions, and a year of business rules from SME interviews. AI generated 4,100 business-aware test cases — covering shipment-status transitions, customs-code validations, and revenue recognition edge cases — with executable assertions in dbt and Snowflake.</p>
+          <p style="margin-top:10px;"><strong>Outcome —</strong> First full UAT cycle ran in 4 days. SMEs only had to triage AI-flagged exceptions instead of authoring tests from scratch. Caught 47 defects pre-production that the legacy regression suite had missed for two release cycles.</p>
+          <p style="margin-top:10px; font-family: var(--mono); font-size:12px; letter-spacing:0.04em; color:var(--muted);">Stack — Snowflake · dbt · Great Expectations · Power BI · Jira (test management)</p>
+          <div class="case__metrics">
+            <div class="case__metric"><span class="num">4 days</span><span class="lbl">UAT cycle (was 6 wks)</span></div>
+            <div class="case__metric"><span class="num">4,100</span><span class="lbl">test cases generated</span></div>
+            <div class="case__metric"><span class="num">47</span><span class="lbl">defects caught early</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- LeapLens / Healthcare -->
+      <article class="case case--4 reveal">
+        <div class="case__cover">
+          <span class="case__cover-num">CASE 04 / LEAPLENS</span>
+          <span class="case__cover-product">LeapLens</span>
+          <svg style="position:absolute; bottom:18px; left:24px; width:64px; height:64px; opacity:0.35;" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="32" cy="40" r="20" fill="none" stroke="#fff" stroke-width="2"/>
+            <circle cx="48" cy="40" r="20" fill="none" stroke="#fff" stroke-width="2"/>
+            <circle cx="40" cy="40" r="6" fill="#fff"/>
+          </svg>
+        </div>
+        <div class="case__body">
+          <span class="case__industry">Healthcare · United States</span>
+          <h3>Achieving 100% data parity across 740 tables for a healthcare network</h3>
+          <p><strong>Challenge —</strong> A US healthcare network was migrating clinical and claims data from Teradata to Snowflake. HIPAA-bound, audit-bound, and zero tolerance for silent data drift — a single mismatched diagnosis code could ripple into denied claims and member care.</p>
+          <p style="margin-top:10px;"><strong>Approach —</strong> Ran LeapLens in parallel to the cut-over, comparing every row, column, aggregate, and downstream report between source and target. AI auto-classified mismatches into "expected (rounding/type-cast)" and "investigate." Engineering team only worked the second bucket.</p>
+          <p style="margin-top:10px;"><strong>Outcome —</strong> Reached and certified 100% data parity across 740 tables before cut-over sign-off. Generated a full audit pack — row counts, column hashes, business-key reconciliation — that the client's internal audit team accepted without requalification. Programme closed on schedule.</p>
+          <p style="margin-top:10px; font-family: var(--mono); font-size:12px; letter-spacing:0.04em; color:var(--muted);">Stack — Teradata · Snowflake · Python · Great Expectations · Tableau</p>
+          <div class="case__metrics">
+            <div class="case__metric"><span class="num">100%</span><span class="lbl">parity certified</span></div>
+            <div class="case__metric"><span class="num">740</span><span class="lbl">tables reconciled</span></div>
+            <div class="case__metric"><span class="num">0</span><span class="lbl">audit re-runs needed</span></div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHAT THESE HAVE IN COMMON -->
+<section style="margin-top: 30px;">
+  <div class="container">
+    <div class="split">
+      <div>
+        <span class="eyebrow">The pattern</span>
+        <h2>What every CloudLeapers engagement has in common.</h2>
+        <p class="lede">Different industries, different source platforms, different scopes — but the same operating model. Senior engineers in the room, AI doing the volume, audit-ready evidence at every gate.</p>
+      </div>
+      <div>
+        <ul class="bullet-list">
+          <li><strong>A scoped, time-boxed discovery</strong> before any code is written. We never quote a migration we haven't measured.</li>
+          <li><strong>Senior engineers own the judgment calls.</strong> AI handles volume; humans handle the 15-20% that needs experience.</li>
+          <li><strong>Parallel-running validation</strong> until the client signs off, not until we sign off.</li>
+          <li><strong>An audit pack at the end</strong> — row counts, parity hashes, test evidence. Your internal audit team will not need to re-run anything.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="cta-band">
+  <div class="container cta-band__inner">
+    <div>
+      <span class="eyebrow" style="color: var(--teal-bright);">Your migration, scoped properly</span>
+      <h2>Most migrations fail in scoping. Yours doesn't have to.</h2>
+      <p class="lede" style="color: rgba(250, 247, 240, 0.78);">Talk to us about a 2-week paid discovery — fixed-fee, fully scoped, with a quantified migration plan you can take to the board.</p>
+    </div>
+    <div class="cta-band__actions">
+      <a href="contact.html" class="btn btn--primary">Talk to us <span class="arr">→</span></a>
+      <a href="contact.html#demo" class="btn btn--ghost">Book a Demo</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a href="index.html" class="brand"><span class="brand-mark"></span>CloudLeapers</a>
+        <p style="margin-top: 14px; font-size: 14px; color: rgba(250, 247, 240, 0.92);">AI-accelerated cloud and data warehouse migration. Built for enterprises that can't afford to wait.</p>
+      </div>
+      <div>
+        <h5>Capabilities</h5>
+        <ul>
+          <li><a href="products.html">Leap Suite</a></li>
+          <li><a href="resources.html">Resource Planning</a></li>
+          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Industries</h5>
+        <ul>
+          <li><a href="#">Retail</a></li>
+          <li><a href="#">Healthcare</a></li>
+          <li><a href="#">Insurance</a></li>
+          <li><a href="#">Logistics</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="contact.html">Talk to us</a></li>
+          <li><a href="contact.html#demo">Book a demo</a></li>
+          <li><a href="contact.html">We're free to talk</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2025 CloudLeapers. All rights reserved.</span>
+      <span><a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Security</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/chatbot.js"></script>
+</body>
+</html>
